@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit>=1.40
+pandas
+numpy
+scikit-learn==1.7.2
+joblib
+shap
+h5py
+torch
+pytorch-tabnet

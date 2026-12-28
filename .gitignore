@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pdm-python
+.env
+.ipynb_checkpoints/
+.DS_Store
+
+# dataset tidak ikut di-upload (ukurannya 24 MB, ambil dari Kaggle)
+Loan_default.csv
+Loan_default.zip
+*.csv

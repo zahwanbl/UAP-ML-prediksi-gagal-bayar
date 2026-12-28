@@ -1,0 +1,27 @@
+[project]
+name = "uap-ml-prediksi-gagal-bayar"
+version = "0.1.0"
+description = "Prediksi nasabah berisiko gagal bayar pinjaman menggunakan MLP dan TabNet"
+authors = [
+    {name = "Siti Zahwa Nabila Putri", email = "zahwaanblptr19@webmail.umm.ac.id"},
+]
+dependencies = [
+    "streamlit>=1.40",
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "scikit-learn>=1.7.2",
+    "joblib>=1.4",
+    "shap>=0.46",
+    "tensorflow>=2.20.0",
+    "torch>=2.4",
+    "pytorch-tabnet>=4.1.0",
+]
+requires-python = ">=3.10,<3.14"
+readme = "README.md"
+license = "MIT"
+
+[tool.pdm]
+distribution = false
+
+[tool.pdm.scripts]
+start = {cmd = ["streamlit", "run", "app.py"]}
