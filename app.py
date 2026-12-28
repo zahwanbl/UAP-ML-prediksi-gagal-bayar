@@ -1,4 +1,5 @@
 import re
+import time
 from pathlib import Path
 
 import streamlit as st
@@ -97,6 +98,7 @@ with st.container(key="pred"):
                 "MaritalStatus": nikah, "HasMortgage": kpr, "HasDependents": tanggungan,
                 "LoanPurpose": tujuan, "HasCoSigner": penjamin,
             }
+            mulai = time.time()
             slot.markdown(sc.panel_memuat(nama), unsafe_allow_html=True)
             components.html(
                 "<script>const d=window.parent.document;const t=d.querySelector('.st-key-pred');"
@@ -107,6 +109,10 @@ with st.container(key="pred"):
                 st.session_state["hasil"] = ("ok", hasil)
             except Exception as e:
                 st.session_state["hasil"] = ("pesan", f"Prediksi gagal diproses: {e}")
+            # model yang sudah termuat menghitung hampir seketika, jadi loading ditahan sebentar agar terlihat
+            sisa = 1.4 - (time.time() - mulai)
+            if sisa > 0:
+                time.sleep(sisa)
 
     status = st.session_state.get("hasil")
     if status is None:
