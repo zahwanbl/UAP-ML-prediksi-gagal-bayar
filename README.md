@@ -3,7 +3,7 @@
 Proyek UAP Praktikum Machine Learning, Universitas Muhammadiyah Malang.
 Disusun oleh Siti Zahwa Nabila Putri (202310370311417).
 
-Demo aplikasi: https://GANTI-DENGAN-LINK-STREAMLIT.streamlit.app
+Demo aplikasi: https://risklens-gagal-bayar.streamlit.app
 
 ## Latar belakang
 
